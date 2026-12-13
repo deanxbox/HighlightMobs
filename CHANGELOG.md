@@ -5,6 +5,7 @@
 - Fixed enderman and creaking icons.
 - The Show Selected filter now persists between sessions.
 - Selection buttons now use red for unselected and green for selected mobs and variants. Partially selected mob entries remain green.
+- Added Minecraft 26.4 support (requires Fabric API 0.169.3+26.4). Minecraft 26.3 remains available on the `26.3` branch.
 
 ## 1.0.4
 

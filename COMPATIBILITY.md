@@ -11,7 +11,8 @@ Build and distribute one runtime JAR per row. Install only the JAR matching the 
 | `1.21.9-1.21.11` | 1.21.9, 1.21.10, 1.21.11 | 1.21.11 |
 | `26.1-26.1.2` | 26.1, 26.1.1, 26.1.2 | 26.1.2 |
 | `26.2` | 26.2 | 26.2 |
-| `master` | 26.3 | 26.3 |
+| `26.3` | 26.3 | 26.3 |
+| `master` | 26.4 | 26.4 |
 
 The shared branches declare exact supported versions in `fabric.mod.json`; `game_versions` in `gradle.properties` lists the same versions for publication. Their archive names include the compatibility group. Mod versions are unchanged.
 

@@ -61,8 +61,8 @@ final class HighlightMobsVariantScreen extends Screen {
 	}
 
 	@Override
-	public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
-		super.extractRenderState(graphics, mouseX, mouseY, partialTick);
+	public void extractRenderState(GuiGraphicsExtractor graphics) {
+		super.extractRenderState(graphics);
 		int titleWidth = this.font.width(this.title);
 		graphics.centeredText(this.font, this.title, this.width / 2 + 10, 15, -1);
 		MobIcons.draw(graphics, this.type, this.width / 2 - titleWidth / 2 - 10, 11, 16);

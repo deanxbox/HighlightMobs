@@ -19,7 +19,8 @@ import net.minecraft.client.model.geom.builders.LayerDefinition;
 import net.minecraft.client.renderer.entity.EntityRenderer;
 import net.minecraft.client.renderer.entity.LivingEntityRenderer;
 import net.minecraft.client.renderer.entity.state.LivingEntityRenderState;
-import net.minecraft.client.renderer.texture.DynamicTexture;
+import net.minecraft.client.renderer.texture.ExternalTextureProvider;
+import net.minecraft.client.renderer.texture.TextureResources;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.Entity;
@@ -296,7 +297,7 @@ final class MobIcons {
 			}
 		}
 		Identifier id = Identifier.fromNamespaceAndPath(HighlightMobsClient.MOD_ID, "face/" + nextTexture++);
-		Minecraft.getInstance().getTextureManager().register(id, new DynamicTexture(() -> id.toString(), image));
+		Minecraft.getInstance().getTextureManager().registerProvider(id, new ExternalTextureProvider(TextureResources.from2dImage(() -> id.toString(), image)));
 		UPLOADED.add(id);
 		return new Face(id, (float) face.width() / face.height());
 	}
